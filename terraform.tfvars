@@ -1,0 +1,6 @@
+vpc_name = "my-terraform-vpc"
+vpc_cidr = "10.0.0.0/16"
+public_subnet_cidr = "10.0.0.0/24"
+private_subnet_cidr = "10.0.2.0/23"
+public_subnet_name = "my-terraform-public-subnet"
+private_subnet_name = "my-terraform-private-subnet"
